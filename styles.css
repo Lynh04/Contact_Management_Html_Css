@@ -1,0 +1,264 @@
+* {
+  box-sizing: border-box;
+}
+.header-dialog__container {
+  display: flex;
+  justify-content: space-between;
+}
+/* Trang trí cái hộp dialog */
+dialog {
+  /*display: block;*/
+  border: none;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  position: absolute;
+  min-width: 398px;
+}
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.dialog__button--close {
+  border: none;
+  background-color: white;
+}
+.noi-dung-dialog {
+  display: grid;
+  gap: 16px;
+}
+.header-dialog {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.dialog__item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+textarea {
+  font-size: 14px;
+  padding: 4px 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  resize: vertical;
+}
+.footer-dialog {
+  padding-top: 16px;
+  width: 100%;
+  display: flex;
+  gap: 8px;
+}
+.body-dialog input {
+  font-size: 14px;
+  padding: 4px 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+.dialog__button--cancel {
+  width: 100%;
+  padding: 8px 16px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background-color: white;
+}
+.dialog__button--add {
+  width: 100%;
+  padding: 8px 16px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background-color: #0a0a0a;
+  color: white;
+}
+.dialog__title {
+  font-size: 18px;
+  font-weight: 600;
+}
+.dialog__description {
+  color: #737373;
+  font-size: 14px;
+}
+body {
+  margin: 0;
+  padding: 32px;
+}
+button {
+  cursor: pointer;
+}
+svg {
+  max-width: 16px;
+  max-height: 16px;
+}
+.content__title {
+  color: #0a0a0a;
+  font-weight: 700;
+  font-size: 30px;
+}
+.content__description {
+  margin-top: 4px;
+  color: #737373;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 32px;
+  gap: 16px;
+}
+.content__add-button {
+  padding: 8px 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  gap: 8px;
+  border-radius: 8px;
+  color: #fafafa;
+  border: 1px solid #0a0a0a;
+  background-color: #0a0a0a;
+  max-height: 36px;
+}
+.search {
+  padding: 8px 12px;
+  margin-bottom: 24px;
+  gap: 8px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+}
+.search input {
+  border: none;
+  width: 100%;
+  min-height: 36px;
+  padding: 0;
+}
+.search input:focus {
+  outline: none;
+}
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact-item {
+  position: relative;
+  border: 1px solid #e5e5e5;
+  border-radius: 14px;
+  padding: 24px;
+  gap: 8px;
+  display: grid;
+}
+.contact-item__actions {
+  display: flex;
+  bottom: 24px;
+  width: 100%;
+  left: 0;
+  max-width: 100%;
+  gap: 8px;
+}
+.contact-item__name {
+  font-weight: 600;
+  font-size: 18px;
+  padding-bottom: 12px;
+  gap: 8px;
+}
+.contact-item__details {
+  padding-bottom: 60px;
+  font-family: Geist, Geist Fallback;
+}
+
+.contact-item__actions button {
+  width: 100%;
+}
+.contact-item__detail--phone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.contact-item__detail--email {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.contact-item__detail--address {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.contact-item__action--edit {
+  padding: 5px 10px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+
+  background-color: white;
+}
+.contact-item__action--edit svg {
+  width: 16px;
+  min-height: 16px;
+}
+.contact-item__action--delete {
+  padding: 5px 10px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: white;
+  color: #e7000b;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+.contact-item__action--delete svg {
+  width: 16px;
+  min-height: 16px;
+}
+.contact-item:hover {
+  box-shadow: 0 1px 3px 0 #0000001a;
+}
+.contact-item__action--edit:hover {
+  background-color: #f5f5f5;
+}
+.contact-item__action--delete:hover {
+  background-color: color-mix(in oklab, #e7000b 10%, transparent);
+}
+@media (min-width: 768px) {
+  .content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contact-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1152px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contact-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  dialog {
+    min-width: 448px;
+  }
+}
